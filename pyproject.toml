@@ -1,0 +1,12 @@
+[project]
+name = "mcdadapters"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "langchain-mcp-adapters>=0.3.2",
+    "langchain-openai>=1.8.7",
+    "langgraph>=1.2.25",
+    "python-dotenv>=1.2.4",
+]
